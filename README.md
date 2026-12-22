@@ -3,22 +3,23 @@ Template repository for projects using webpack
 
 Installations: `npm install --save-dev webpack webpack-cli webpack-dev-server webpack-merge`
 
+Make `dev` folder for production: `mkdir ./dev`.
+
 Build Project: `npm run build`
 
 Run Dev Server: `npm run dev`
 
 Deploy Project:
-1. Run `git branch gh-pages` only the first time. Rest of the steps are to be run on every deploy or redeployment.
-2. Ensure all work is commited. Run `git status` to check.
-3. Run `git checkout gh-pages && git merge main --no-edit`.
-4. Run `npx webpack`.
-5. Run the following in order:
+1. Ensure all work is commited. Run `git status` to check.
+2. Run `git checkout gh-pages && git merge main --no-edit`.
+3. Run `npm run build`.
+4. Run the following in order:
 ```bash
 git add dist -f && git commit -m "Deployment commit"  
 npm run deploy  
 git checkout main
 ```
-6. On GitHub, change **Source Branch** to `gh-pages`.
+5. On GitHub, change **Source Branch** to `gh-pages`.
 
 Links:
 - [Dev Server](http://localhost:8080/)
