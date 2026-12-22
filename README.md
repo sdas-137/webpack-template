@@ -1,11 +1,11 @@
 # webpack-template
 Template repository for projects using webpack
 
-Installations: `npm install --save-dev webpack webpack-cli webpack-dev-server webpack-merge`
+Installations: `npm install`
 
-Make `dev` folder for production: `mkdir ./dev`.
+Make `dist` folder for production: `mkdir ./dist`.
 
-Build Project: `npm run build`
+Build Project for production: `npm run build`
 
 Run Dev Server: `npm run dev`
 
